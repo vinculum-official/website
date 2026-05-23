@@ -18,8 +18,8 @@
                 for the better.
                 <br />
                 visit our github at
-                <a class="underline text-gray-300" href="https://github.com/vinculum" target="_blank">
-                    https://github.com/vinculum
+                <a class="underline text-gray-300" href="https://github.com/vinculum-official" target="_blank">
+                    https://github.com/vinculum-official
                 </a>
                 <br /><br />
                 we &lt;3 opensource.
