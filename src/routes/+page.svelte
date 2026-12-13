@@ -34,6 +34,7 @@
                 <li><a class="underline" href="https://cairn.vncl.xyz">cairn - notes app</a></li>
                 <li><a class="underline" href="https://chatrooms.vncl.xyz">chatrooms - make private chatrooms</a></li>
                 <li><a class="underline" href="https://kontentklear.vncl.xyz">kontentklear - remove backgrounds from images, on-device</a></li>
+                <li><a class="underline" href="https://quicksave.vncl.xyz">quicksave - markdown notes, on device, downloadable as pdfs</a></li>
             </ul>
         </div>
 
